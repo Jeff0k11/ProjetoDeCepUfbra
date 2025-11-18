@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFEB3B"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".activities.CadastroUsuario">
+
+    <TextView
+        android:id="@+id/cadastroUsuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-100dp"
+        android:layout_marginBottom="90dp"
+        android:gravity="center_horizontal"
+        android:text="Cadastro Usuario"
+        android:textColor="#000000"
+        android:textSize="24sp" />
+
+    <EditText
+        android:id="@+id/nomeUsuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:ems="10"
+        android:hint="Nome Completo"
+        android:inputType="text"
+        android:textColor="#000000"
+        android:textColorHint="#808080" />
+
+    <EditText
+        android:id="@+id/cpfUsuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:ems="10"
+        android:hint="CPF"
+        android:inputType="number"
+        android:textColor="#000000"
+        android:textColorHint="#808080" />
+
+    <EditText
+        android:id="@+id/enderecoUsuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:ems="10"
+        android:hint="Endereço (CEP)"
+        android:inputType="text"
+        android:textColor="#000000"
+        android:textColorHint="#808080" />
+
+    <EditText
+        android:id="@+id/loginUsuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:ems="10"
+        android:hint="Login"
+        android:inputType="text"
+        android:textColor="#000000"
+        android:textColorHint="#808080" />
+
+    <EditText
+        android:id="@+id/senhaUsuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:ems="10"
+        android:hint="Senha"
+        android:inputType="textPassword"
+        android:textColor="#000000"
+        android:textColorHint="#808080" />
+
+    <EditText
+        android:id="@+id/confirmarSenhaUsuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:ems="10"
+        android:hint="Confirmar senha"
+        android:inputType="textPassword"
+        android:textColor="#000000"
+        android:textColorHint="#808080" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:backgroundTint="#FFC107"
+        android:text="Cadastrar Usuario"
+        android:textSize="20sp" />
+</LinearLayout>
