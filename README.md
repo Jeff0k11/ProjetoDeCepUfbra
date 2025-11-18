@@ -1,55 +1,64 @@
 # ProjetoDeCepUfbra
 
-Projeto Java para consulta e validação de CEP e UF. Este projeto fornece utilitários para pesquisar, validar e formatar endereços (CEP/UF) e inclui exemplos de uso e instruções para compilar e executar.
+Aplicativo Android desenvolvido no Android Studio usando Java para consulta e validação de CEP e UF. O projeto contém utilitários e telas de exemplo para pesquisar, validar e formatar endereços (CEP/UF).
 
 ## Status
 
+- Plataforma: Android (Android Studio)
 - Linguagem: Java
-- Build: Maven
-- Versão mínima do Java: 11
+- Build: Gradle
+- Versão mínima do Java: 11 (compatibilidade com toolchain Android conforme configuração do projeto)
 
 ## Pré-requisitos
 
-- Java 11 ou superior
-- Maven 3.6+
+- Android Studio
+- Java 11 (ou conforme configuração do projeto)
+- Gradle (wrapper incluído)
 
-## Como compilar
+## Abrir o projeto
 
 1. Clone o repositório:
 
    git clone https://github.com/Jeff0k11/ProjetoDeCepUfbra.git
    cd ProjetoDeCepUfbra
 
-2. Compile e gere o JAR:
+2. Abra o Android Studio e selecione "Open an existing Android Studio project" apontando para a pasta clonada.
 
-   mvn clean package
+## Como compilar e executar
 
-O artefato gerado ficará em target/ (nome do JAR conforme o pom.xml).
+- Usando o Gradle wrapper (recomendado):
 
-## Como executar
+    ./gradlew assembleDebug
+    ./gradlew installDebug   # instala no dispositivo/emulador conectado
 
-Exemplo de execução do JAR (ajuste o nome do JAR conforme build):
+- Pelo Android Studio: clique em Run (▶) para executar no emulador ou dispositivo.
 
-    java -jar target/projetodecepufbra-1.0-SNAPSHOT.jar
-
-Se o projeto for uma biblioteca, importe-o como dependência no seu projeto Maven.
-
-## Uso
-
-- Validação de CEP: (descrição breve do método/endpoint)
-- Busca por CEP/UF: (descrição breve do método/endpoint)
-
-(Incluir exemplos de código/entrada aqui conforme necessário.)
-
-## Dependências
-
-Este projeto não possui dependências externas obrigatórias além das bibliotecas gerenciadas pelo Maven. Atualize o arquivo pom.xml para incluir dependências adicionais quando necessário.
+Observação: ajuste minSdkVersion e targetSdkVersion no arquivo app/build.gradle conforme necessário. Valores sugeridos:
+- minSdkVersion: 21 (Android 5.0)
+- targetSdkVersion: 33
 
 ## Testes
 
-Execute os testes com:
+- Testes unitários (JVM):
 
-    mvn test
+    ./gradlew test
+
+- Testes instrumentados (emulador/dispositivo):
+
+    ./gradlew connectedAndroidTest
+
+## Uso
+
+Este repositório contém exemplos de Activity/Fragment e classes utilitárias para:
+- Validar formato de CEP
+- Buscar informações de endereço dada uma entrada de CEP
+- Mapear e validar UF (unidade federativa)
+
+Inclua exemplos de código ou descrições de classes específicas conforme necessário no README.
+
+## Dependências
+
+Verifique os arquivos build.gradle (nível de projeto e app) para a lista de dependências utilizadas. Atualize conforme necessário.
 
 ## Contribuição
 
@@ -62,8 +71,3 @@ Distribuído sob a licença MIT. Veja o arquivo LICENSE para mais detalhes.
 ## Autor
 
 Jeff0k11
-
-
----
-
-README atualizado automaticamente pelo GitHub Copilot Chat Assistant.
